@@ -6,17 +6,17 @@ Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments al
 - **Grains** and **Wander**: granular clouds and three wandering playheads
 - **Synth** and **FM6**: a four-voice synth and a six-operator DX7 emulation that loads DX7 banks from the SD card
 - **FM drums**: 13 FM kits with a step sequencer (Euclid, probability, automation)
-- **SOMA**: a pair of cross-fed delays you can play, inspired by the SOMA Laboratory Lyra-8 (new in 2.60)
+- **SOMA**: a pair of cross-fed delays you can play, inspired by the SOMA Laboratory Lyra-8 (new in 2.60; sources, tempo sync and a freezing HOLD in 2.66–2.67)
 - **Bounce in place**, **MIDI Capture**, **FX MOD**, **Shimmer** and **Cloud** reverbs
 
 **Manual and download:** https://imd1982-hub.github.io/IrakliyMOD/
 
-**Builds:** 2.65 beta and 2.66 beta (emulation only). The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patches: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
+**Build:** 2.67. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
 
 ## Install
 
 1. The device must run the official Roland firmware **5.52**.
-2. Copy `SP404MKII_APP1.bin` from the zip to the root of the SD card.
+2. Make your `SP404MKII_APP1.bin` on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) from Roland’s 5.52 file and copy it to the root of the SD card.
 3. `SHIFT` + `UTILITY` → SETTINGS → VERSION → UPDATE.
 4. To go back, install the official 5.52 from Roland the same way.
 
