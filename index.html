@@ -319,7 +319,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
   <h2>Not a groovebox. A sampler with company.</h2>
   <div class="two">
     <div><p>There are many grooveboxes, and they do that job better than a Roland sampler could be made to. Think instead of a sampler on a desk with a granular synth, a drum machine and a synth plugged into it. Here there is nothing to plug in: those devices are inside. Their sound goes through the same effects and buses, gets bounced to pads and played like any other sample.</p></div>
-    <div class="warn"><p style="margin:0 0 8px"><b>Experimental firmware.</b> On the author’s device so far: builds up to 2.62, the Skip Back fix of 2.64 and the mixer (2.68 – 2.69). Everything else since 2.63 — SPECTR, the gliding mixer moves and the louder KEYS of 2.70 – 2.71 among it — was tested in emulation only (the firmware’s own code run in an emulator).</p><p style="margin:0">Back up your projects first. Going back to the official 5.52 is one update away.</p></div>
+    <div class="warn"><p style="margin:0 0 8px"><b>Experimental firmware.</b> The author plays every build on his own SP-404MKII, 2.71 included; the automated tests run the firmware’s own code in an emulator.</p><p style="margin:0">Back up your projects first. Going back to the official 5.52 is one update away.</p></div>
   </div>
 </div></section>
 </div>
@@ -653,7 +653,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
  <dt>Sample pads only</dt><dd>the engines are not in the mixer; their level is on their own pages</dd>
  <dt>SEND and SIDE CHAIN</dt><dd>with SEND below 100 a part of the pad sounds on DRY, so the SP’s SIDE CHAIN with DRY as its source reacts to that pad too. At SEND 100 the pad is wholly on its bus</dd>
  <dt>Untouched when unused</dt><dd>a pad at VOL 100, PAN C, SEND 100 is passed on to the SP’s mix unchanged</dd></dl></div>
- <p class="muted" style="margin:8px 0 0">The mixer has been played on the author’s device (2.68 – 2.69). The <kbd>SUB PAD</kbd> start / stop of 2.70 and the gliding moves of 2.71 were tested in emulation only.</p></div><div><div class="shots"><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer"></canvas><figcaption>A03 chosen · VOL 100, PAN L20, 60 % to BUS 1; A05 muted; the thin bars are the levels</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_dry"></canvas><figcaption>A pad on DRY · the third cell shows the bus SEND would give it</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_pick"></canvas><figcaption>Pick-up · CTRL 1 has not reached B11’s value yet (&gt;&gt;)</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_solo"></canvas><figcaption>Solo · A09 plays (S), the others are silent</figcaption></figure></div></div></div>
+</div><div><div class="shots"><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer"></canvas><figcaption>A03 chosen · VOL 100, PAN L20, 60 % to BUS 1; A05 muted; the thin bars are the levels</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_dry"></canvas><figcaption>A pad on DRY · the third cell shows the bus SEND would give it</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_pick"></canvas><figcaption>Pick-up · CTRL 1 has not reached B11’s value yet (&gt;&gt;)</figcaption></figure><figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="mixer_solo"></canvas><figcaption>Solo · A09 plays (S), the others are silent</figcaption></figure></div></div></div>
   <div class="next"><a href="#capture">← MIDI Capture</a><a href="#effects">Effects →</a></div>
 </div></section></div>
 
@@ -707,7 +707,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="feat"><h3>Skip Back freeze fixed <span class="ver">2.64</span></h3><p>Saving Skip Back to a pad with Grains, Wander or KEYS loaded could freeze the SP: the engine had taken the memory the SP needs to write the pad. Now 500 KB stay free for the SP, and REC on Skip Back unloads the engine, which reloads its own pad and settings when you return. The longest sample an engine holds is about 2.7 s shorter (stereo). SETTINGS → VERSION shows the free memory (H…).</p></div>
     <div class="feat"><h3>Loops and velocity <span class="ver">2.60–2.65</span></h3><p>SUB PAD held through the REC that closes a Grains / Wander loop now plays from the loop’s first pass. VEL gives the synths their hit strength even when the main screen is set to FIX. FM6’s TONE is recorded by the loop.</p></div>
   </div>
-  <p class="muted" style="margin-top:14px">Played on the author’s device: up to 2.62, the Skip Back fix of 2.64 and the mixer (2.68 – 2.69). The rest of 2.63 – 2.71 was tested in emulation only (the firmware’s own code run in an emulator) — please report anything odd.</p>
+  <p class="muted" style="margin-top:14px">Every build, 2.71 included, is played by the author on his own SP-404MKII; the automated tests run the firmware’s own code in an emulator. Please report anything odd.</p>
   <h3 style="margin-top:30px">Earlier: 2.50 – 2.59</h3>
   <div class="grid-feat">
     <div class="feat"><h3>Engines sleep when silent <span class="ver">2.58</span></h3><p>Once opened, Grains, Wander or KEYS used to be computed for good, sounding or not — 16–19 % of the processor on the device, and clicks in everything else. Now an engine sleeps after half a second of silence and wakes in the block of the next note.</p></div>
@@ -777,7 +777,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
       </ol>
     </div>
     <div class="warn">
-      <p style="margin:0"><b>Experimental firmware.</b> On the author’s device so far: builds up to 2.62, the Skip Back fix of 2.64 and the mixer (2.68 – 2.69). Everything else since 2.63, the whole of 2.70 – 2.71 among it, was tested in emulation only. It is made by one person; it is not a Roland product and Roland does not support it. Install at your own risk, and back up your project to a computer first.</p>
+      <p style="margin:0"><b>Experimental firmware.</b> The author plays every build on his own SP-404MKII, 2.71 included; the automated tests run the firmware’s own code in an emulator. It is made by one person; it is not a Roland product and Roland does not support it. Install at your own risk, and back up your project to a computer first.</p>
     </div>
   </div>
 </div></section></div>
