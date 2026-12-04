@@ -2,7 +2,8 @@
 
 Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments already inside.
 
-- **KEYS**: a pad's sample as a 10-voice chromatic instrument with a filter, LFOs and a modulation matrix
+- **KEYS**: a pad's sample as a 10-voice chromatic instrument with a filter, LFOs and a modulation matrix; **SPECTR** stops the playhead without dropping the pitch (new in 2.70)
+- **Mixer**: volume, pan, bus send, mute and solo for every pad that has sounded, over a playing pattern (new in 2.68)
 - **Grains** and **Wander**: granular clouds and three wandering playheads
 - **Synth** and **FM6**: a four-voice synth and a six-operator DX7 emulation that loads DX7 banks from the SD card
 - **FM drums**: 13 FM kits with a step sequencer (Euclid, probability, automation)
@@ -11,7 +12,7 @@ Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments al
 
 **Manual and download:** https://imd1982-hub.github.io/IrakliyMOD/
 
-**Build:** 2.67. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
+**Build:** 2.71. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
 
 ## Install
 
