@@ -349,7 +349,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
 <body>
 
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#start" style="text-decoration:none;color:inherit">IrakliyMOD<small>3.21</small></a>
+  <a class="brand" href="#start" style="text-decoration:none;color:inherit">IrakliyMOD<small>3.23</small></a>
   <nav class="tabs" aria-label="Modules">
     <a href="#start">Start</a><a href="#new">New in 3.21</a><a href="#tour">Tour</a><a href="#try">Try this</a><a href="#grains">Grains</a><a href="#wander">Wander</a><a href="#keys">KEYS</a><a href="#synth">Synth</a><a href="#fm6">FM6 · DX7</a><a href="#drums">Drums</a><a href="#bounce">Bounce &amp; Looper</a><a href="#capture">Capture</a><a href="#mixer">Mixer</a><a href="#effects">Effects</a><a href="#cheats">Shortcuts</a><a href="#news">What’s new</a><a href="#install">Install</a>
   </nav>
@@ -361,10 +361,10 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="wrap"><div class="hero">
   <div>
     <div class="eyebrow">Unofficial firmware · Roland SP-404MKII</div>
-    <h1>IrakliyMOD<span class="v">version 3.21 · based on Roland 5.52</span></h1>
+    <h1>IrakliyMOD<span class="v">version 3.23 · based on Roland 5.52</span></h1>
     <p class="thesis">Your SP-404MKII, whole — with six instruments built in.</p>
     <p class="lede">The sampler stays the sampler: pads, patterns, effects, resampling, the Looper and Skip Back work as they do in Roland 5.52. IrakliyMOD puts six extra devices <b>inside</b> it — three that play your samples, three that make their own sound. All six are worked with the same keys, each has its own looper, and each can be printed to a pad or recorded into the stock Looper <b>while the music keeps playing</b>.</p>
-    <div class="cta"><a class="btn primary" href="#install">Install 3.21</a><a class="btn" href="#new">New: the FX chain</a><a class="btn" href="#start" data-go="fit">How it fits together</a><a class="btn" href="#start" data-go="load">Load a sample</a><a class="btn" id="yt" href="#start">Video</a></div>
+    <div class="cta"><a class="btn primary" href="#install">Install 3.23</a><a class="btn" href="#new">New: the FX chain</a><a class="btn" href="#start" data-go="fit">How it fits together</a><a class="btn" href="#start" data-go="load">Load a sample</a><a class="btn" id="yt" href="#start">Video</a></div>
     <p class="note">Every screen on this page is drawn by the firmware’s own code (run in an emulator) — not mock-ups.</p>
   </div>
   <figure class="device" style="margin:0"><canvas class="oled" id="hero" width="1024" height="512" aria-label="SP-404MKII screen"></canvas><div class="cap"><span id="heroCap"></span><span class="dots" id="heroDots"></span></div></figure>
@@ -375,7 +375,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="eyebrow">Big update · 3.21</div>
     <h2>Your effects, anywhere in the chain</h2>
     <p>Roland’s effects chip is closed, so until now our effects could only live on BUS 1. Now an FX chain sits above it: SOMA, Shimmer, Cloud and the new <b>WRECK</b> go before Roland’s buses or after them — on the whole mix and on LINE IN, MIC and USB. Up to six effects at once. Plus three LFOs and two looping envelopes in every engine, a looper in the mixer and a lighter sound engine.</p>
-    <div class="cta"><a class="btn" href="#new">See the big update →</a><a class="btn ghost" href="#install">Install 3.21</a></div>
+    <div class="cta"><a class="btn" href="#new">See the big update →</a><a class="btn ghost" href="#install">Install 3.23</a></div>
   </div>
   <figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="chain_soma_shim" aria-label="The FX chain screen: SOMA before MFX, Shimmer after it"></canvas><figcaption>SHIFT + MFX · SOMA before MFX, Shimmer after it; under the arrow, Roland’s effects on BUS 1–4</figcaption></figure>
 </div></section>
@@ -1319,20 +1319,20 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="dlname">Make your IrakliyMOD file</div>
     <div class="dlmeta">The site does not carry Roland’s firmware. Choose your own <span class="mono">SP404MKII_APP1.bin</span> from the official Roland 5.52 update: the page checks it, adds IrakliyMOD to it here in your browser and gives the result back. Nothing is uploaded anywhere.</div>
     <div class="patchrow">
-      <span class="dlmeta">IrakliyMOD 3.21</span>
+      <span class="dlmeta">IrakliyMOD 3.23</span>
       <input type="file" id="pfile" accept=".bin">
       <button class="btn primary" id="pgo" type="button" disabled>Make the file</button>
     </div>
     <div class="dlmeta" id="pmsg" role="status">Waiting for the Roland 5.52 file.</div>
     <div class="dlmeta" id="psave" hidden><a class="btn primary" id="plink">Save SP404MKII_APP1.bin</a> <span id="phash" class="hash"></span></div>
-    <div class="dlmeta">Also: <a href="extras/IrakliyMOD_3_21_extras.zip">README (Russian, 3.08 – 3.21) + FM6 example banks + screens</a> · <a href="IrakliyMOD_manual.pdf">Manual (PDF)</a></div>
+    <div class="dlmeta">Also: <a href="extras/IrakliyMOD_3_23_extras.zip">README (Russian, 3.08 – 3.23) + FM6 example banks + screens</a> · <a href="IrakliyMOD_manual.pdf">Manual (PDF)</a></div>
   </div>
   <div class="two">
     <div>
       <ol class="plain">
         <li>The device must run the official Roland firmware <b>5.52</b>. The mod replaces only <span class="mono">SP404MKII_APP1.bin</span>. Take that file from Roland’s 5.52 update and make your IrakliyMOD file with it above; keep the original for going back.</li>
         <li>Copy <span class="mono">SP404MKII_APP1.bin</span> to the root of the SD card and update the same way as an official release: <kbd>SHIFT</kbd><span class="plus">+</span><kbd>UTILITY</kbd> → SETTINGS → VERSION → UPDATE.</li>
-        <li>Check the version: SETTINGS → VERSION shows <span class="mono">IrakliyMOD 3.21</span>.</li>
+        <li>Check the version: SETTINGS → VERSION shows <span class="mono">IrakliyMOD 3.23</span>.</li>
         <li>For FM6 banks, copy the <span class="mono">FM6</span> folder from the extras zip (or your own .SYX banks in a folder of that name) to the root of the card.</li>
         <li>To go back, install the official 5.52 from Roland the same way. Keep a copy of the synth preset file if you go back to a version before 2.63 (or before 2.65 if an LFO is set to UNI). KEYS settings saved by 2.67 are not read by older versions — they start from their defaults. The synth preset file saved by 2.69 or later is read wrongly by 2.68 and older (WAVE) — copy <span class="mono">_imod_synth.bin</span> from the card first if you may go back. The preset file and the KEYS settings changed format again in 2.84, 3.08 and 3.09: older versions read presets saved by 3.21 wrongly and start KEYS from its defaults — copy <span class="mono">_imod_synth.bin</span> and <span class="mono">KEYS.IMK</span> first. A project that had ~SOMA on BUS 1 shows an empty effect there since 2.96.</li>
       </ol>
@@ -1430,7 +1430,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { do
 // ---- the patcher: Roland's own 5.52 file + our patch = the IrakliyMOD file, all in the browser
 (function(){
   const BASE_SHA='4a3d67711e14dcc97d50249a4eee7dd6df0251a2f37757cbbe2556c233730d80', BASE_LEN=2652672;
-  const VER='3_21', NAME='3.21', SHA='0be8f1e32ea0682c77833274768eaea39b6fa26ba728f40b635f4006e38cf091';
+  const VER='3_23', NAME='3.23', SHA='4b57e7f103573d9c143733642d5ae280322417babe331839cb1d934619ca650d';
   const $=id=>document.getElementById(id), file=$('pfile'), go=$('pgo'), msg=$('pmsg'), save=$('psave'), link=$('plink'), ph=$('phash');
   if(!file) return;
   let url=null;
