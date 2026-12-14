@@ -349,7 +349,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
 <body>
 
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#start" style="text-decoration:none;color:inherit">IrakliyMOD<small>3.23</small></a>
+  <a class="brand" href="#start" style="text-decoration:none;color:inherit">IrakliyMOD<small>3.28</small></a>
   <nav class="tabs" aria-label="Modules">
     <a href="#start">Start</a><a href="#new">New in 3.21</a><a href="#tour">Tour</a><a href="#try">Try this</a><a href="#grains">Grains</a><a href="#wander">Wander</a><a href="#keys">KEYS</a><a href="#synth">Synth</a><a href="#fm6">FM6 · DX7</a><a href="#drums">Drums</a><a href="#bounce">Bounce &amp; Looper</a><a href="#capture">Capture</a><a href="#mixer">Mixer</a><a href="#effects">Effects</a><a href="#cheats">Shortcuts</a><a href="#news">What’s new</a><a href="#install">Install</a>
   </nav>
@@ -361,10 +361,10 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="wrap"><div class="hero">
   <div>
     <div class="eyebrow">Unofficial firmware · Roland SP-404MKII</div>
-    <h1>IrakliyMOD<span class="v">version 3.23 · based on Roland 5.52</span></h1>
+    <h1>IrakliyMOD<span class="v">version 3.28 · based on Roland 5.52</span></h1>
     <p class="thesis">Your SP-404MKII, whole — with six instruments built in.</p>
     <p class="lede">The sampler stays the sampler: pads, patterns, effects, resampling, the Looper and Skip Back work as they do in Roland 5.52. IrakliyMOD puts six extra devices <b>inside</b> it — three that play your samples, three that make their own sound. All six are worked with the same keys, each has its own looper, and each can be printed to a pad or recorded into the stock Looper <b>while the music keeps playing</b>.</p>
-    <div class="cta"><a class="btn primary" href="#install">Install 3.23</a><a class="btn" href="#new">New: the FX chain</a><a class="btn" href="#start" data-go="fit">How it fits together</a><a class="btn" href="#start" data-go="load">Load a sample</a><a class="btn" id="yt" href="#start">Video</a></div>
+    <div class="cta"><a class="btn primary" href="#install">Install 3.28</a><a class="btn" href="#new">New: the FX chain</a><a class="btn" href="#start" data-go="fit">How it fits together</a><a class="btn" href="#start" data-go="load">Load a sample</a><a class="btn" id="yt" href="#start">Video</a></div>
     <p class="note">Every screen on this page is drawn by the firmware’s own code (run in an emulator) — not mock-ups.</p>
   </div>
   <figure class="device" style="margin:0"><canvas class="oled" id="hero" width="1024" height="512" aria-label="SP-404MKII screen"></canvas><div class="cap"><span id="heroCap"></span><span class="dots" id="heroDots"></span></div></figure>
@@ -375,7 +375,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="eyebrow">Big update · 3.21</div>
     <h2>Your effects, anywhere in the chain</h2>
     <p>Roland’s effects chip is closed, so until now our effects could only live on BUS 1. Now an FX chain sits above it: SOMA, Shimmer, Cloud and the new <b>WRECK</b> go before Roland’s buses or after them — on the whole mix and on LINE IN, MIC and USB. Up to six effects at once. Plus three LFOs and two looping envelopes in every engine, a looper in the mixer and a lighter sound engine.</p>
-    <div class="cta"><a class="btn" href="#new">See the big update →</a><a class="btn ghost" href="#install">Install 3.23</a></div>
+    <div class="cta"><a class="btn" href="#new">See the big update →</a><a class="btn ghost" href="#install">Install 3.28</a></div>
   </div>
   <figure class="shot" style="margin:0"><canvas width="512" height="256" data-frame="chain_soma_shim" aria-label="The FX chain screen: SOMA before MFX, Shimmer after it"></canvas><figcaption>SHIFT + MFX · SOMA before MFX, Shimmer after it; under the arrow, Roland’s effects on BUS 1–4</figcaption></figure>
 </div></section>
@@ -715,9 +715,9 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="eyebrow">Mixer · 2.91 – 3.21</div>
     <h2>The mixer got a looper and the sample points</h2>
     <dl class="keys">
-      <dt><kbd>REC</kbd></dt><dd>on the mixer: WAIT — the first pad or knob starts the take — <kbd>REC</kbd> closes the loop, any length. <kbd>REC</kbd> again stops and starts it</dd>
-      <dt><kbd>RESAMPLE</kbd></dt><dd>overdub while it plays; <kbd>SHIFT</kbd><span class="plus">+</span><kbd>DEL</kbd> erases the loop, <kbd>SHIFT</kbd><span class="plus">+</span><kbd>EXIT</kbd> stops it</dd>
-      <dt>it records</dt><dd>pads of any bank with their velocity, <kbd>SUB PAD</kbd>, VOL, PAN, SEND and the sample points below. It plays on the main screen and in the mixer, and on after you leave the mixer</dd>
+      <dt><kbd>REC</kbd></dt><dd>on the mixer: armed (a blinking ring in the status line) — the first pad or knob starts the take — <kbd>REC</kbd> closes the loop, any length. <kbd>REC</kbd> again stops and starts it</dd>
+      <dt><kbd>RESAMPLE</kbd></dt><dd>overdub while it plays; <kbd>SHIFT</kbd><span class="plus">+</span><kbd>DEL</kbd> twice erases the loop (3.26), <kbd>SHIFT</kbd><span class="plus">+</span><kbd>EXIT</kbd> stops it; <kbd>SHIFT</kbd><span class="plus">+</span><kbd>REC</kbd> saves it as a pattern through MIDI Capture (3.26)</dd>
+      <dt>it records</dt><dd>pads of any bank with their velocity, <kbd>SUB PAD</kbd>, VOL, PAN, SEND and the sample points below. It plays on every page and inside the engines (3.26), without pressing the pads on the screen</dd>
       <dt><kbd>SHIFT</kbd><span class="plus">+</span>CTRL 1 · 2 · 3</dt><dd>START · LOOP · END of the chosen pad; while <kbd>SHIFT</kbd> is held the three bars show them in % of the sample. They are the pad’s own points, the same as on START / END, and play from the pad’s next hit</dd>
       <dt>buses</dt><dd>set the SP’s way with <kbd>REMAIN</kbd>. While the mixer’s loop records or plays, <kbd>REMAIN</kbd> does not change buses (BUS LOCKED), so a pad hit by the loop never moves a bus by accident</dd>
     </dl>
@@ -1102,7 +1102,7 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
   <div class="eyebrow">Pad mixer · new in 2.68 · EQ in 2.77 · looper in 2.91</div><h2>Mixer</h2><p class="lead">Every pad that has sounded since power-on — played by hand or by a pattern — gets a column: its volume, its pan, the share of it that goes to its bus effect, a three-band EQ, mute and solo, and a level meter beside it. The mixer works on the sounding voices, so you can balance a pattern while it plays, without stopping and without leaving the screen. Since 2.91 it has a looper of its own, and since 3.18 <kbd>SHIFT</kbd> turns the knobs into the chosen pad’s START, LOOP and END.</p>
   <div class="open"><b>Open:</b> <kbd>REMAIN</kbd><span class="plus">+</span><kbd>SUB PAD</kbd> on the SP’s own screens (main, pattern) · <kbd>EXIT</kbd> on the mixer closes it</div>
   <div class="two"><div><div class="tbl"><table class="pages"><tbody>
- <tr><td><kbd>VALUE</kbd> turn</td><td>choose a pad: eight columns to a screen, in pad order A01 … J16. When the mixer opens, the pad that sounded last is chosen; a pad you press plays as usual and becomes the chosen one</td></tr>
+ <tr><td><kbd>VALUE</kbd> turn</td><td>choose a pad: eight columns to a screen, in pad order A01 … J16 (3.26: seven, once an engine has been opened — turned right to the end, <kbd>VALUE</kbd> chooses the engine’s column: VOL · PAN · SEND of the engine you opened last). When the mixer opens, the pad that sounded last is chosen; a pad you press plays as usual and becomes the chosen one</td></tr>
  <tr><td>CTRL 1 · VOL</td><td>0–127: 100 = as it is, 0 = silence, 127 = 27 % louder. It sits on top of the pad’s own level, which the mixer leaves alone</td></tr>
  <tr><td>CTRL 2 · PAN</td><td>L50 … C … R50, with a small flat spot at C</td></tr>
  <tr><td>CTRL 3 · SEND</td><td>0–100: that share of the pad goes to its bus, the rest to DRY — the loudness stays the same. 100 = as without the mixer, 0 = the pad is dry</td></tr>
@@ -1196,9 +1196,19 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
 
 <!-- ============ NEWS ============ -->
 <div class="view" id="news"><section><div class="wrap">
-  <div class="eyebrow">Release notes · 2.60 – 3.21</div>
+  <div class="eyebrow">Release notes · 2.60 – 3.28</div>
   <h2>What’s new since 2.59</h2>
-  <h3>2.83 – 3.21 · the big update <a class="more" href="#new" style="font-size:14px;margin-left:8px">overview →</a></h3>
+  <h3>3.22 – 3.28 · latest</h3>
+  <div class="grid-feat">
+    <div class="feat"><h3>The mixer’s loop plays everywhere <span class="ver">3.26</span></h3><p>The loop now starts its pads the way a hand does, without pressing them on the screen: holding <kbd>MFX</kbd> no longer lets the loop’s pads pick effects, and the loop keeps playing on any page and inside KEYS, Grains, Wander, the synth, FM6 and the drums. Lights of its pads stay off while it plays.</p></div>
+    <div class="feat"><h3>Loop to a pattern <span class="ver">3.26</span></h3><p><kbd>SHIFT</kbd><span class="plus">+</span><kbd>REC</kbd> on the mixer opens MIDI Capture with the mixer’s loop alone: the window is the loop, the project tempo, no quantize. Pick a pad and save it as a pattern as usual.</p></div>
+    <div class="feat"><h3>An engine column in the mixer <span class="ver">3.26</span></h3><p>Behind a dotted line on the right: the engine you opened last — GRN, WND, KEY, NLG, FM6 or DRM. Turn <kbd>VALUE</kbd> right to the end to choose it; CTRL 1–3 set its VOL, PAN and SEND (the share on its bus, the rest to DRY). Seven pads to a screen now.</p></div>
+    <div class="feat"><h3>Every looper shows the same <span class="ver">3.27</span></h3><p>As in KEYS: a blinking ring while it waits, a filled circle while it records or overdubs, a triangle with the pass while it plays, a square when stopped — in the status line, with no pop-ups. Erasing: DEL? blinks there, a second press within 2 s clears (CLEAR). The mixer, Grains, Wander, the synth and the drums alike; the mixer’s <kbd>SHIFT</kbd><span class="plus">+</span><kbd>DEL</kbd> asks twice now.</p></div>
+    <div class="feat"><h3>Lighter Shimmer and Cloud <span class="ver">3.22–3.23</span></h3><p>The reverbs run in a light mode: one input diffuser per side and no extra output taps, the level made up. Less load with the synth and two of our effects playing.</p></div>
+    <div class="feat"><h3>Late blocks: a probe and a guard <span class="ver">3.23–3.25</span></h3><p>SETTINGS → VERSION shows late audio blocks (O … L … D … R … W … G …), refreshed every second. When a block starts very late, the effects after MFX repeat their last 1.3 ms instead of clicking.</p></div>
+    <div class="feat"><h3>Fixes <span class="ver">3.24–3.28</span></h3><p>The drums: <kbd>SHIFT</kbd><span class="plus">+</span><kbd>REC</kbd> bounces the drum you hit, then plain <kbd>REC</kbd> writes it (3.24); in OVERDUB a new drum’s first hit no longer plays again right after you strike it (3.28).</p></div>
+  </div>
+  <h3 style="margin-top:30px">2.83 – 3.21 · the big update <a class="more" href="#new" style="font-size:14px;margin-left:8px">overview →</a></h3>
   <div class="grid-feat">
     <div class="feat"><h3>The FX chain <span class="ver">2.96–3.20</span></h3><p><kbd>SHIFT</kbd><span class="plus">+</span><kbd>MFX</kbd> opens three slots, FX1–FX3: MFX — Roland’s chip with its four buses — and two of ours. Left of MFX ours play before the chip, in the BUS 1 pads; right of it, after the chip on the whole mix. Roland’s bus effects are listed under the arrow from MFX (2.97, 3.03); free slots show a dash (3.20). The MFX button pulses while only our chain works (3.03–3.05).</p></div>
     <div class="feat"><h3>Our effects on every output <span class="ver">2.93–3.17</span></h3><p>Shimmer and Cloud first moved after the chip in 2.93. The wet sound is at the level it has on BUS 1 (2.95), RESAMPLE, the Looper and Skip Back record it (2.95–3.00), and since 3.17 it leaves through LINE OUT and USB as well as the phones.</p></div>
@@ -1319,20 +1329,20 @@ ul.pts{margin:0 0 14px;padding-left:18px}ul.pts li{margin:4px 0}
     <div class="dlname">Make your IrakliyMOD file</div>
     <div class="dlmeta">The site does not carry Roland’s firmware. Choose your own <span class="mono">SP404MKII_APP1.bin</span> from the official Roland 5.52 update: the page checks it, adds IrakliyMOD to it here in your browser and gives the result back. Nothing is uploaded anywhere.</div>
     <div class="patchrow">
-      <span class="dlmeta">IrakliyMOD 3.23</span>
+      <span class="dlmeta">IrakliyMOD 3.28</span>
       <input type="file" id="pfile" accept=".bin">
       <button class="btn primary" id="pgo" type="button" disabled>Make the file</button>
     </div>
     <div class="dlmeta" id="pmsg" role="status">Waiting for the Roland 5.52 file.</div>
     <div class="dlmeta" id="psave" hidden><a class="btn primary" id="plink">Save SP404MKII_APP1.bin</a> <span id="phash" class="hash"></span></div>
-    <div class="dlmeta">Also: <a href="extras/IrakliyMOD_3_23_extras.zip">README (Russian, 3.08 – 3.23) + FM6 example banks + screens</a> · <a href="IrakliyMOD_manual.pdf">Manual (PDF)</a></div>
+    <div class="dlmeta">Also: <a href="extras/IrakliyMOD_3_28_extras.zip">README (Russian, 3.08 – 3.28) + FM6 example banks + screens</a> · <a href="IrakliyMOD_manual.pdf">Manual (PDF)</a></div>
   </div>
   <div class="two">
     <div>
       <ol class="plain">
         <li>The device must run the official Roland firmware <b>5.52</b>. The mod replaces only <span class="mono">SP404MKII_APP1.bin</span>. Take that file from Roland’s 5.52 update and make your IrakliyMOD file with it above; keep the original for going back.</li>
         <li>Copy <span class="mono">SP404MKII_APP1.bin</span> to the root of the SD card and update the same way as an official release: <kbd>SHIFT</kbd><span class="plus">+</span><kbd>UTILITY</kbd> → SETTINGS → VERSION → UPDATE.</li>
-        <li>Check the version: SETTINGS → VERSION shows <span class="mono">IrakliyMOD 3.23</span>.</li>
+        <li>Check the version: SETTINGS → VERSION shows <span class="mono">IrakliyMOD 3.28</span>.</li>
         <li>For FM6 banks, copy the <span class="mono">FM6</span> folder from the extras zip (or your own .SYX banks in a folder of that name) to the root of the card.</li>
         <li>To go back, install the official 5.52 from Roland the same way. Keep a copy of the synth preset file if you go back to a version before 2.63 (or before 2.65 if an LFO is set to UNI). KEYS settings saved by 2.67 are not read by older versions — they start from their defaults. The synth preset file saved by 2.69 or later is read wrongly by 2.68 and older (WAVE) — copy <span class="mono">_imod_synth.bin</span> from the card first if you may go back. The preset file and the KEYS settings changed format again in 2.84, 3.08 and 3.09: older versions read presets saved by 3.21 wrongly and start KEYS from its defaults — copy <span class="mono">_imod_synth.bin</span> and <span class="mono">KEYS.IMK</span> first. A project that had ~SOMA on BUS 1 shows an empty effect there since 2.96.</li>
       </ol>
@@ -1430,7 +1440,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { do
 // ---- the patcher: Roland's own 5.52 file + our patch = the IrakliyMOD file, all in the browser
 (function(){
   const BASE_SHA='4a3d67711e14dcc97d50249a4eee7dd6df0251a2f37757cbbe2556c233730d80', BASE_LEN=2652672;
-  const VER='3_23', NAME='3.23', SHA='4b57e7f103573d9c143733642d5ae280322417babe331839cb1d934619ca650d';
+  const VER='3_28', NAME='3.28', SHA='19fa15c2f573a4689fe7d58a038191c41eba58b8383e4710df831e47c653c21a';
   const $=id=>document.getElementById(id), file=$('pfile'), go=$('pgo'), msg=$('pmsg'), save=$('psave'), link=$('plink'), ph=$('phash');
   if(!file) return;
   let url=null;
