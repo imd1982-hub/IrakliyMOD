@@ -2,10 +2,14 @@
 
 Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments already inside.
 
+- **Pad tools** (new in 3.78–3.95): FILTER, X-FADE, MONO and **PRINT FX** in the START / END menu — they rewrite the pad's own sample; PRINT FX records the pad through the effects and writes it back onto the same pad
+- **Kept on the card** (3.66–3.87): the mixer's state and EQ; user presets of KEYS and Grains with the sample inside; a USER bank in FM6
+- **Engines through RESAMPLE**: play an engine into Roland's own RESAMPLE in real time, for as long as you like
+- **Wander: TAPE · DECAY · BROKEN** (3.84–3.85) and **INS / SEND for each chain effect** (3.87)
 - **FX chain** (new in 2.96–3.21): our effects before Roland's effects chip or after it — on the whole mix and on LINE IN, MIC and USB audio; up to six effects at once
 - **WRECK** (new in 3.04–3.12): waveshaper, bit and rate crush, dropouts, stutters and tape stops, crackle, glitch and noise
 - **Modulation**: three LFOs and two looping envelopes (REPEAT) in KEYS, Grains, the synth and FM6 (3.08)
-- **KEYS**: a pad's sample as a 5-voice chromatic instrument with a filter, LFOs and a modulation matrix; **SPECTR** stops the playhead without dropping the pitch (new in 2.70)
+- **KEYS**: a pad's sample as a chromatic instrument with a filter, LFOs and a modulation matrix; **SPECTR** stops the playhead without dropping the pitch (new in 2.70)
 - **Mixer**: volume, pan, bus send, sends to the other buses and to our master effect (M.SEND), mute, solo and a three-band EQ for every pad, plus the playing engine's column, over a playing pattern; a looper of its own (new in 2.68; EQ in 2.77; looper in 2.91; pages and sends in 3.38–3.44)
 - **LOOP pads** restart when a pattern or the mixer's loop hits them again, and take new START / LOOP / END at the end of their loop (3.61–3.65)
 - **Grains** and **Wander**: granular clouds and three wandering playheads
@@ -17,7 +21,7 @@ Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments al
 
 **Manual and download:** https://imd1982-hub.github.io/IrakliyMOD/
 
-**Build:** 3.65. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
+**Build:** 3.95. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
 
 ## Install
 
