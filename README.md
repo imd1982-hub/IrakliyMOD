@@ -2,6 +2,13 @@
 
 Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments already inside.
 
+**Latest (4.26–4.29)**
+
+- **Grains**: turn POSITION and the whole cloud moves to the new place at once; a new sample starts at DENSITY 50 ms
+- **Filter TYPE** turns without steps from LP24 to NOTCH and HP24 in every engine that has it, and MORPH in the matrix of KEYS and Grains moves it from any of them
+- A **synth loop** keeps its sounding note when you leave for the main screen and come back
+- **SHIFT + MARK** opens the sample engine at once from a synth, Looper or Skip Back; **REMAIN + pad** reaches every page
+
 **New in version 4 (3.96–4.25)**
 
 - **ADDITIVE**: a new synth with 32 harmonics in every note — draw them by hand, morph between two spectra, lift one overtone out, let them drift
@@ -25,14 +32,14 @@ Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments al
 - **LOOP pads** restart when a pattern or the mixer's loop hits them again, and take new START / LOOP / END at the end of their loop (3.61–3.65)
 - **Grains** and **Wander**: granular clouds and three wandering playheads
 - **ANALOG** and **FM6**: a four-voice synth and a six-operator DX7 emulation whose presets are DX7 bank files on the SD card (copy the `FM6` folder from the extras zip; since 3.59)
-- **One filter everywhere**: the synth's ladder filter with six types — LP24, LP12, MULTI, NOTCH, HP24, COMB with DAMP and COMB− — in ANALOG, FM6, KEYS, Grains and Wander (2.81–2.82, reworked in 4.22)
+- **One filter everywhere**: the synth's ladder filter with six types — LP24, LP12, BP24, HP24, NOTCH, COMB with DAMP and COMB− — in ANALOG, FM6, KEYS, Grains and Wander (2.81–2.82, reworked in 4.22 and 4.28)
 - **FM drums**: 19 FM kits with a step sequencer (Euclid, probability, automation)
 - **SOMA**: a pair of cross-fed delays you can play, inspired by the SOMA Laboratory Lyra-8; **Shimmer** and **Cloud** reverbs — all in the FX chain
 - **Bounce in place**, **MIDI Capture**, **FX MOD** — on Roland's effects and, since 3.29, on ours
 
 **Manual and download:** https://imd1982-hub.github.io/IrakliyMOD/
 
-**Build:** 4.25. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
+**Build:** 4.29. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
 
 ## Install
 
