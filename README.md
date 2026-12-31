@@ -2,7 +2,16 @@
 
 Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments already inside.
 
-**Latest (4.26–4.29)**
+**Latest (4.30–4.45)**
+
+- **SHARD**, a new effect in the FX chain: it slices the bar and puts it together again, by itself (six types, 128 patterns) or by hand, with **32 effects on the pads** and a loop of your moves. `ROLL + RECORD SETTING` opens the pads. [How to use it, with films](https://imd1982-hub.github.io/IrakliyMOD/#shard)
+- **Fixed**: gaps and crackle in recordings made with Shimmer, Cloud, SOMA or WRECK after MFX (Looper, RESAMPLE, Skip Back, PRINT FX)
+- **PRINT FX**: exact start, a smooth seam in LOOP, a faded TAIL, and the reason on the screen when it cannot print
+- **X-FADE** with LOOP on START: the end of the loop now goes over into its own beginning
+- After MFX the **MIX** of our effects takes the dry sound away
+- **FM drums**: no flicker, lighter, and always at the project's tempo
+
+**Before that (4.26–4.29)**
 
 - **Grains**: turn POSITION and the whole cloud moves to the new place at once; a new sample starts at DENSITY 50 ms
 - **Filter TYPE** turns without steps from LP24 to NOTCH and HP24 in every engine that has it, and MORPH in the matrix of KEYS and Grains moves it from any of them
@@ -39,7 +48,7 @@ Unofficial firmware for the Roland SP-404MKII: a sampler with its instruments al
 
 **Manual and download:** https://imd1982-hub.github.io/IrakliyMOD/
 
-**Build:** 4.29. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
+**Build:** 4.45. The repository does not carry Roland’s firmware: on the [site](https://imd1982-hub.github.io/IrakliyMOD/#install) you choose your own `SP404MKII_APP1.bin` from the official Roland 5.52 update and the page adds IrakliyMOD to it in your browser (patch: [patches/](patches/)). Manual: [IrakliyMOD_manual.pdf](IrakliyMOD_manual.pdf).
 
 ## Install
 
